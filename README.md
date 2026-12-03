@@ -2,9 +2,9 @@
 
 # Hi, I'm Shreya Narasimha Kamath 👋
 
-### ECE undergrad · 5G RAN & PHY · FPGA / RTL · Hardware Acceleration of Wireless Systems
+### ECE undergrad · ASIC & FPGA Design · 5G RAN & PHY · Hardware Acceleration
 
-*I'm interested in where wireless algorithm design meets efficient hardware, taking ideas from MATLAB models all the way to RTL running on an FPGA.*
+*I'm interested in where wireless and ML algorithms meet efficient hardware, taking ideas from MATLAB models to RTL on an FPGA and on towards ASIC silicon.*
 
 <br>
 
@@ -20,7 +20,7 @@
 
 I'm a **B.Tech Electronics and Communication Engineering** student at **VIT Chennai** (2023–2027, CGPA 8.55/10).
 
-My focus is **5G RAN architecture, physical-layer signal processing, and hardware acceleration of wireless systems**. I work on 5G NR air-interface and baseband pipelines, build system-level models, and write RTL for FPGA-oriented designs. I'm interested in bridging **PHY/MAC algorithm design and efficient hardware implementation**, aimed at **O-RAN compliant, low-latency RAN deployments**, using VLSI and high-level synthesis techniques.
+I'm passionate about **ASIC and FPGA design**: writing RTL, verifying it, prototyping on FPGAs, and taking designs through synthesis and timing closure towards silicon. I apply that to **5G RAN architecture, physical-layer signal processing, and hardware acceleration of wireless and ML workloads**, working on 5G NR air-interface and baseband pipelines and building system-level models. I'm interested in bridging **PHY/MAC algorithm design and efficient hardware implementation**, aimed at **O-RAN compliant, low-latency RAN deployments**, using VLSI and high-level synthesis techniques.
 
 - 🔭 **Currently working on:** a **radiation-tolerant FPGA architecture on the Zynq-7000**
 - 🔲 **Also building:** a YOLO-based FPGA accelerator for real-time object detection
@@ -36,10 +36,11 @@ My focus is **5G RAN architecture, physical-layer signal processing, and hardwar
 
 | Area | What draws me in |
 |---|---|
-| 📶 **5G NR & RAN** | Air-interface and baseband processing, OFDM, MIMO, network slicing (eMBB, URLLC, mMTC), link budgets, channel modelling |
-| ⚡ **Hardware acceleration** | Mapping PHY/MAC and ML workloads to FPGAs with parallel, pipelined architectures and efficient dataflow |
+| 🧠 **ASIC design & VLSI** | RTL design, logic synthesis, static timing analysis (setup/hold/slack), and the RTL-to-GDSII flow |
+| 🔲 **FPGA design & prototyping** | Verilog/VHDL on Xilinx Vivado, parallel and pipelined architectures, and resource-efficient implementations |
+| ⚡ **Hardware acceleration** | Mapping PHY/MAC and ML workloads to FPGAs and ASICs with efficient dataflow and memory architectures |
 | 🛰️ **Reliable FPGA design** | Architectures that keep working in harsh environments, such as radiation-tolerant designs |
-| 🧠 **Digital design & VLSI** | RTL design, logic synthesis, static timing analysis (setup/hold/slack), and the RTL-to-GDSII flow |
+| 📶 **5G NR & RAN** | Air-interface and baseband processing, OFDM, MIMO, network slicing (eMBB, URLLC, mMTC), link budgets, channel modelling |
 | 🔦 **Optical communication** | Free-space optics (FSO), underwater optical wireless (UWOC), and quantum key distribution |
 | 🧬 **Neuromorphic & edge DSP** | Spiking neural networks for low-power adaptive filtering |
 | 🔌 **Embedded systems** | ARM Cortex-M, LoRa, real-time telemetry, safety-critical communication |
@@ -118,10 +119,20 @@ A multi-layer communication architecture for inter-pod and intra-pod links, carr
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" alt="Shreya's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShreyaNarasimhaKamath&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaNarasimhaKamath&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
 
 ## 🤝 Let's Connect
 
-I'm happy to talk about **5G PHY/RAN, FPGA and RTL design, hardware acceleration, or optical communication**, and I'm open to opportunities in these areas.
+I'm happy to talk about **ASIC and FPGA design, RTL, hardware acceleration, 5G PHY/RAN, or optical communication**, and I'm open to opportunities in these areas.
 
 📧 [shreyakamath41@gmail.com](mailto:shreyakamath41@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/shreya-kamath-7a9b471b0)
 
