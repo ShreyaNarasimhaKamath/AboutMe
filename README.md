@@ -119,16 +119,7 @@ A multi-layer communication architecture for inter-pod and intra-pod links, carr
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="170" alt="Shreya's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShreyaNarasimhaKamath&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyaNarasimhaKamath&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
