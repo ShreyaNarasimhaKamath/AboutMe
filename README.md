@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shreya--kamath-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreya-kamath-7a9b471b0)
 [![Gmail](https://img.shields.io/badge/Email-shreyakamath41%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyakamath41@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=ShreyaNarasimhaKamath&label=Profile+views&color=0e75b6&style=for-the-badge)
+
 
 </div>
 
